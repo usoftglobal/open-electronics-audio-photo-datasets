@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "title": "Byte & Key: PC Software & Security Product Specifications, Price Bands & Buying Guides Dataset (2026.12)",
+    "upload_type": "dataset",
+    "description": "<p>Structured open dataset for <strong>PC Software & Security</strong> curated from <a href=\"https://byteandkey.com/en\">Byte & Key (byteandkey.com)</a>. Contains 383 verified product entities with observed USD market price ranges and technical specifications (<code>products.csv</code>), plus 250 structured buying guides with FAQs and selection criteria (<code>buying_guides.json</code>) spanning 8 categories (of 1,144 live guides in source as of 2026-12-18).</p>",
+    "creators": [
+      {
+        "name": "Skillflare Data Research",
+        "affiliation": "Skillflare Open Data Initiative"
+      }
+    ],
+    "keywords": [
+      "PC Software & Security",
+      "product specifications",
+      "buying guides",
+      "price benchmarks",
+      "open dataset",
+      "byteandkey.com"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "language": "eng",
+    "version": "2026.12",
+    "related_identifiers": [
+      {
+        "identifier": "https://byteandkey.com/en",
+        "relation": "isDerivedFrom",
+        "resource_type": "other"
+      },
+      {
+        "identifier": "https://github.com/usoftglobal/open-electronics-audio-photo-datasets/tree/main/datasets/byteandkey",
+        "relation": "isSupplementTo",
+        "resource_type": "dataset"
+      }
+    ]
+  }
+}

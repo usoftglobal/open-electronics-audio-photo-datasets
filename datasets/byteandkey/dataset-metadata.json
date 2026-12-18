@@ -1,0 +1,18 @@
+{
+  "title": "Byte & Key PC Software & Security Guides",
+  "id": "usoftglobal/byteandkey-specs-guides",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "subtitle": "383 PC Software & Security product specs, USD price bands & 250 buying guides.",
+  "description": "Structured open dataset of 383 verified pc software & security product entities (with real observed USD market price bands and technical specs) and 250 structured buying guides with buyer FAQs across 8 categories. Curated from Byte & Key (https://byteandkey.com/en) and live buying guides (https://byteandkey.com/en/guides). Licensed under CC-BY-4.0.",
+  "keywords": [
+    "ecommerce",
+    "product-specs",
+    "buying-guides",
+    "pc-software-security",
+    "byteandkey"
+  ]
+}

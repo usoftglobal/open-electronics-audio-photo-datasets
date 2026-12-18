@@ -1,0 +1,18 @@
+{
+  "title": "Cartridge & Code Gaming Hardware Specs",
+  "id": "usoftglobal/cartridgeandcode-specs-guides",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "subtitle": "89 Video Games & Gaming Hardware product specs, USD price bands & 250 buying gu…",
+  "description": "Structured open dataset of 89 verified video games & gaming hardware product entities (with real observed USD market price bands and technical specs) and 250 structured buying guides with buyer FAQs across 3 categories. Curated from Cartridge & Code (https://cartridgeandcode.com/en) and live buying guides (https://cartridgeandcode.com/en/guides). Licensed under CC-BY-4.0.",
+  "keywords": [
+    "ecommerce",
+    "product-specs",
+    "buying-guides",
+    "video-games-gaming-hardware",
+    "cartridgeandcode"
+  ]
+}

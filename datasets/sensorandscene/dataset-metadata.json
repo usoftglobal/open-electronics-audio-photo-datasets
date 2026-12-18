@@ -1,0 +1,18 @@
+{
+  "title": "Sensor & Scene Cameras & Photography Specs",
+  "id": "usoftglobal/sensorandscene-specs-guides",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "subtitle": "836 Cameras & Photography product specs, USD price bands & 250 buying guides.",
+  "description": "Structured open dataset of 836 verified cameras & photography product entities (with real observed USD market price bands and technical specs) and 250 structured buying guides with buyer FAQs across 18 categories. Curated from Sensor & Scene (https://sensorandscene.com/en) and live buying guides (https://sensorandscene.com/en/guides). Licensed under CC-BY-4.0.",
+  "keywords": [
+    "ecommerce",
+    "product-specs",
+    "buying-guides",
+    "cameras-photography",
+    "sensorandscene"
+  ]
+}
